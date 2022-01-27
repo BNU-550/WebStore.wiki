@@ -69,8 +69,32 @@ This project will be created following the four basic database operations: CREAT
 2. Dynamic homepage.
 
 
-### Summary
+# Report
 
-Currently our features are limited but additional features will be included during the maintenance of the website. The maintenance will include bug fixes, performance fixes and other necessary fixes.  As mentioned in the Background our website will have multiple services targeted to university students to make shopping for students much easier and much cheaper for the student. 
+As a team we decided to build a web application that would benefit students. Our Aim was to build a web application that students can use as a tool in their everyday lives to make their student life easier and more efficient. This involved creating a Web application which allowed users to purchase various items. An example of a similar website would be Amazon.
+
+Although we are very passionate about this idea, we quickly realised that this was too ambitious to complete by the required deadline, so we decided to simply and specialise our Project to further suit the Assignment brief.
+Our team settled on a website which specialises in sourcing the best price for top sought-after Phones used by students. This allowed us to focus on the main functions of the website.
+
+These functions were logging in, displaying different pages which contained phones unique to each respective brand, allowing the user to view the details of each phone, add available phones to cart, view cart summary, enter their information and checkout.
+
+Upon reviewing our previous design, we concluded that building a web application which had numerous sections to which the user could access was too complex at our current stage. Although it was disappointing, we were satisfied with the experience we gained from this project and hope to put these newfound skills to use in future projects.
+
+Overall, we were happy with the changes we made to our project after re-evaluating our design.  We understood our limitations at our current stage, but we were able to construct a prototype within the given space of time. From this we gained the confidence needed to apply these skills into pursuing our original project idea in the future.
+
+If we were given the opportunity to start our application from the beginning with no time constraints, we would have liked to implement more features that would benefit the user. These features would have included a Wishlist which would have allowed users to add various phones to an account specific wish list. From here the user would be able to remove selected items and generate a sharable link that would allow guests to view her Wishlist.
+On each Phone details page, I would have liked to have added sub-links which allowed the user to view accessories (such as cases, head/earphones, chargers etc.) associated which each phone. 
+
+To further expand on our web application, we would have liked to have implement a Bundles section. In this section, a user can purchase phones as part of a customisable bundle. The user can select a base phone which includes options of cases and various accessories for the user to select from. Bundles will be set at an exclusive price specifically available to students. A concept we had for our web application was to seek partnership with student discount providers such as UNIDAYS, in hopes of providing the best possible prices for students.
+
+We aspired to create a service that students could benefit from. Upon university verification (via UNIDAYS) the user would be given access to a Buy/Sell page which would allow the student to browse items listed by fellow students. Students can list old tech they may not use to new students who have just enrolled who may not have the funds to purchases such items. This feature stops old belongings from going to waste in hopes of helping new students whilst also help students recycle their items.
+
+Reflecting on our Homepage; as team we understood that we could have preformed better here. If we were to start again, we would have like to display more information about our aims and products we aim to sell. Moreover, we felt the homepage should have been more user-friendly.
+
+Inconclusion, we were satisfied with the result, but we have realised we could have performed better. Minor areas we could have improved would have been the ability for the user to search for products. This feature would boost the overall usability of our web application.
+Another usability feature we would have liked to implement would be the ability for the user to sort items by price (High to low, vice versa), featured, top selling etc. 
+
+We had also planned on implementing a membership card feature that would provide a loyal user of our future student discounts on new brand deals and more. The membership would offer a reward system for the user. By using our services, it will give users reward points or discounts. 
+
 
 
