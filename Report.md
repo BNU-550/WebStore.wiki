@@ -44,7 +44,12 @@ and allows you to return to the homepage
 * Have an adaptive display depending on users device. 
 
 
+# Use Case Diagrams
+![Use Case Diagrams](https://github.com/BNU-550/asp-team-project-jat/blob/main/JAT/Diagrams/Use%20Cases.png)
 
+
+# ERD Diagrams
+![Entity Relationship Diagrams](https://github.com/BNU-550/asp-team-project-jat/blob/main/JAT/Diagrams/ERD%20Diagrams.png)
 
 
 # Current Features
