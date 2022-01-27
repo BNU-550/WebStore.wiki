@@ -52,6 +52,91 @@ and allows you to return to the homepage
 ![Entity Relationship Diagrams](https://github.com/BNU-550/asp-team-project-jat/blob/main/JAT/Diagrams/ERD%20Diagrams.png)
 
 # Project Testing 
+The User and Manager have separate permissions. This is to distinguish between which user is given access to a staff portal where a user can add/edit/delete products on the web page.
+ ![Project Testing](image)
+Users Log in information is saved to the database upon registering an account
+ ![Project Testing](image)
+Admins can access the admin portal
+ 
+![Project Testing](image)
+ 
+
+The list of Brands is stored in the database. Storing brands in the database enabled us easily categorise phones.
+ 
+![Project Testing](image)
+
+
+
+The list of Phones is stored in the database. Here we detailed each phone with an Brand, Supplier, Title, price and image
+ 
+![Project Testing](image)
+
+
+
+
+
+List of Suppliers are stored in the database
+ ![Project Testing](image)
+
+Each brand displays a page which displays respective phones. 
+  ![Project Testing](image)
+ 
+
+
+
+
+Each respective brand has its own respective page.
+ 
+![Project Testing](image)
+
+
+
+
+
+
+
+The user can browse various phone brands from the homepage
+ ![Project Testing](image)
+From the homepage you can view current promotions on the website, such as upcoming phones
+ ![Project Testing](image)
+
+
+when browsing phones under each brand, you can view phone details
+ ![Project Testing](image)
+On each respective phone details page, you can choose to add a phone to cart
+ ![Project Testing](image)
+You can add several phones to your cart
+![Project Testing](image)
+
+Your cart calculates the total cost of your basket
+ 
+![Project Testing](image)
+
+
+
+
+
+
+
+
+
+Once happy, you can check out through your ShoppingCart this brings you to 
+a page where you can enter your shipping information 
+ ![Project Testing](image)
+
+From here you can choose to enter a promocode which will apply a discount
+  ![Project Testing](image)
+ 
+
+ 
+
+After successfully checking out you are given a page thanking you for your purchase 
+and allows you to return to the homepage
+ ![Project Testing](image)
+
+
+Shopping cart migrates upon signing (having said you had added items to your shopping cart before creating an account)
+ ![Project Testing](image)
 
 
 # Technology Evaluation
