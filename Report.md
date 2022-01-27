@@ -51,6 +51,12 @@ and allows you to return to the homepage
 # ERD Diagrams
 ![Entity Relationship Diagrams](https://github.com/BNU-550/asp-team-project-jat/blob/main/JAT/Diagrams/ERD%20Diagrams.png)
 
+# Project Testing 
+
+
+# Technology Evaluation
+
+
 
 # Current Features
 This project will be created following the four basic database operations: CREATE, READ, UPDATE, DELETE. These operations are commonly known as CRUD.
@@ -95,6 +101,9 @@ Inconclusion, we were satisfied with the result, but we have realised we could h
 Another usability feature we would have liked to implement would be the ability for the user to sort items by price (High to low, vice versa), featured, top selling etc. 
 
 We had also planned on implementing a membership card feature that would provide a loyal user of our future student discounts on new brand deals and more. The membership would offer a reward system for the user. By using our services, it will give users reward points or discounts. 
+
+
+# Team Evaluation
 
 
 
