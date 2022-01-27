@@ -45,7 +45,7 @@ and allows you to return to the homepage
 
 
 # Use Case Diagrams
-![Use Case Diagrams](https://github.com/BNU-550/asp-team-project-jat/blob/main/JAT/Diagrams/Use%20Cases.png)
+![Use Case Diagrams](https://github.com/BNU-550/WebStore/blob/master/wwwroot/Images/UseCaseWebStore.PNG)
 
 
 # ERD Diagrams
