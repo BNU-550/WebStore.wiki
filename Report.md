@@ -52,65 +52,83 @@ and allows you to return to the homepage
 ![Entity Relationship Diagrams](https://github.com/BNU-550/asp-team-project-jat/blob/main/JAT/Diagrams/ERD%20Diagrams.png)
 
 # Project Testing 
-The User and Manager have separate permissions. This is to distinguish between which user is given access to a staff portal where a user can add/edit/delete products on the web page.
- ![Project Testing](image)
-Users Log in information is saved to the database upon registering an account
- ![Project Testing](image)
+The User and Manager have separate permissions. This is to distinguish between which user is given access to a staff portal where a user can add/edit/delete products on the web page.  
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture1.png)  
+
+
+
+Users Log in information is saved to the database upon registering an account  
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture2.png)
+
+  
+
 Admins can access the admin portal
- 
-![Project Testing](image)
- 
+   
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture3.png)  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture4.png)
+  
 
 The list of Brands is stored in the database. Storing brands in the database enabled us easily categorise phones.
- 
-![Project Testing](image)
-
+   
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture5.png)
+  
 
 
 The list of Phones is stored in the database. Here we detailed each phone with an Brand, Supplier, Title, price and image
- 
-![Project Testing](image)
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture6.png)
 
 
 
 
 
-List of Suppliers are stored in the database
- ![Project Testing](image)
+List of Suppliers are stored in the database  
+  
+ ![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture7.png)
 
 Each brand displays a page which displays respective phones. 
-  ![Project Testing](image)
- 
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture8.png)
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture9.png)
 
 
 
 
 Each respective brand has its own respective page.
- 
-![Project Testing](image)
-
-
-
-
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture10.png)
 
 
 
 The user can browse various phone brands from the homepage
- ![Project Testing](image)
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture11.png)
+
+  
 From the homepage you can view current promotions on the website, such as upcoming phones
- ![Project Testing](image)
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture12.png)
 
 
 when browsing phones under each brand, you can view phone details
- ![Project Testing](image)
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture13.png)
+  
+  
 On each respective phone details page, you can choose to add a phone to cart
- ![Project Testing](image)
+   
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture14.png)
+  
 You can add several phones to your cart
-![Project Testing](image)
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture15.png)
 
 Your cart calculates the total cost of your basket
- 
-![Project Testing](image)
+   
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture16.png)
 
 
 
@@ -122,21 +140,80 @@ Your cart calculates the total cost of your basket
 
 Once happy, you can check out through your ShoppingCart this brings you to 
 a page where you can enter your shipping information 
- ![Project Testing](image)
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture17.png)
 
 From here you can choose to enter a promocode which will apply a discount
-  ![Project Testing](image)
+
+
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture18.png)
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture19.png)
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture20.png)
  
 
  
 
 After successfully checking out you are given a page thanking you for your purchase 
 and allows you to return to the homepage
- ![Project Testing](image)
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture21.png)
 
 
 Shopping cart migrates upon signing (having said you had added items to your shopping cart before creating an account)
- ![Project Testing](image)
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture22.png)
+
+  
+  
+User is directed to Homepage at initial start-up.
+  
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture23.png)
+ 
+The user can view each of the product brand pages 
+   
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture24.png)
+
+  
+The user can view each Phones details
+   
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture25.png)
+  
+
+From here the user should be able to view the supplier and title of the phone but due to unforeseen errors this is not displayed. 
+   
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture26.png)
+
+
+
+
+The user should then be able to add a product to their shopping cart.
+ 
+![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture36.png)
+ 
+
+
+  
+
+
+Using MVC, we encountered a null exception issue which issue caused errors when attempting to display product names.
+We developed a prototype which displays how the shopping cart should have functioned.  
+  
+ ![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture38.png)
+
+The User can then checkout and enter their shipping information.
+  
+ ![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture39.png)
+ 
+
+
+
+Upon completing their order request the customer is given a ‘Thank you for your order’ message
+  
+ ![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture339.png)
+
+COULD NOT ADD MY ACCOUNT BECAUSE VIDEO WAS RAZOR AND WE DID MVC.
 
 
 # Technology Evaluation
