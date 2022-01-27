@@ -75,7 +75,7 @@ This project will be created following the four basic database operations: CREAT
 2. Dynamic homepage.
 
 
-# Report
+# Application Evaluation
 
 As a team we decided to build a web application that would benefit students. Our Aim was to build a web application that students can use as a tool in their everyday lives to make their student life easier and more efficient. This involved creating a Web application which allowed users to purchase various items. An example of a similar website would be Amazon.
 
