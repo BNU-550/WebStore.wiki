@@ -238,10 +238,11 @@ Using MVC allowed our team to separate controllers for each view, this also help
   
 ![Technology Evaluation](https://github.com/BNU-550/WebStore/blob/master/images/44.png)
 
- 
+   
 
-Views we also created through each controller
-![Technology Evaluation](https://github.com/BNU-550/WebStore/blob/master/images/44.png)
+Views we also created through each controller 
+  
+![Technology Evaluation](https://github.com/BNU-550/WebStore/blob/master/images/55.png)
 
  
 
