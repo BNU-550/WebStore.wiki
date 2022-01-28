@@ -282,6 +282,10 @@ We had also planned on implementing a membership card feature that would provide
 
 
 # Team Evaluation
-
+Our teamwork on this project was good but still needs improvement in multiple areas. Our job rolls were Amir as project manager, Timmy as lead programmer and Jose as lead designer. we all completed our given tasks to the best of our current abilities. Jose oversaw the design of project in addition to the use case diagrams. He managed to complete them in time for the rest of the team to go through and make last minute changes if necessary. Timothy was the lead programmer and was in charge of the coding side of our project. He managed to lead a team to create a great prototype to present. In addition to working on other parts of the project. Amir was the project manager and oversaw the group project and split the work between the team members. In addition to partially working on other parts of the project. 
+  
+We all preformed great on our given tasks.  Individually we work great, but this project was to show our group work and we did good in terms of getting the assignment completed in due time. We do need to improve on different aspects of each our job rolls and teamwork skills. The most important skill we all need to improve on is communicating with other team members and our time management skills. Our vital issue was time management because we all had busy schedules due to not having a good work and assignment schedule. During our project we had a couple issues that held us back, but we managed to overcome the issue by researching online on how to fix the problem we had and overcome. 
+  
+Our biggest problem was migrating part because we initially tried to stat our project on mac because most of our team members had Mac Books and felt that would be the better option. Our issue was that during the migration step the commands or steps weren’t updated to adapt to the latest version of the extension and it wouldn’t successfully complete the migration stage for us to be able to continue. Luckily our lead programmer managed to figure out a solution by researching the problem and solve the migration step to help us complete the group project. I believe that our problem was an issue of not having enough experience on using mac for our main coding software.
 
 
