@@ -49,7 +49,7 @@ and allows you to return to the homepage
 
 
 # ERD Diagrams
-![Entity Relationship Diagrams](https://github.com/BNU-550/asp-team-project-jat/blob/main/JAT/Diagrams/ERD%20Diagrams.png)
+![Entity Relationship Diagrams](https://github.com/BNU-550/WebStore/blob/master/images/Screenshot%202022-01-27%20at%2023.40.28.png)
 
 # Project Testing 
 The User and Manager have separate permissions. This is to distinguish between which user is given access to a staff portal where a user can add/edit/delete products on the web page.  
@@ -138,7 +138,7 @@ Your cart calculates the total cost of your basket
 
 
 
-Once happy, you can check out through your ShoppingCart this brings you to 
+Once happy, you can check out through your Shopping Cart this brings you to 
 a page where you can enter your shipping information 
   
 ![Project Testing](https://github.com/BNU-550/WebStore/blob/master/images/Picture17.png)
@@ -219,22 +219,38 @@ COULD NOT ADD MY ACCOUNT BECAUSE VIDEO WAS RAZOR AND WE DID MVC.
 # Technology Evaluation
 
 
-
-# Current Features
-This project will be created following the four basic database operations: CREATE, READ, UPDATE, DELETE. These operations are commonly known as CRUD.
-
-**Main Features:**
-1. Sellers(Brand deal Sponsors) will have access to **Stock Control**.
-2. Stock Control used by Staff/Brand deal Sponsors is a singular interface where the user can **CREATE, UPDATE and DELETE** Products on the database. Stock Control access is limited to the Staff and the brand deal sponsors.
-3. Customers have access to the homepage, listing and shopping cart.
-4. Listing uses the operation **READ**. This page retrieves data from the database and displays it to the costumer.
-5. Listing has a button to add the pretended amount of products to the shopping cart.
-6. The Shopping Cart has the option to remove products from an order or increase the amount of the product added to the cart.
-7. 
+A Razor Page is very similar to ASP.NET MVC. The main distinction between Razor pages and MVC is that the model and controller code is included within the Razor Page itself.   
+The key advantage of MVC is separation of concern. Separation of concern means we divide the application Model, Control and View. This allowed us to divide the workload amongst our Team with ease.  
+When creating methods in an MVC controller you can create views directly from such methods. This was very beneficial as we could scaffold views as well through this method.
   
-**Potential Features:**
-1. Login system with different levels of permission.
-2. Dynamic homepage.
+![Technology Evaluation](https://github.com/BNU-550/WebStore/blob/master/images/11.png)
+   
+![Technology Evaluation](https://github.com/BNU-550/WebStore/blob/master/images/22.png)
+  
+![Technology Evaluation](https://github.com/BNU-550/WebStore/blob/master/images/33.png)
+
+ 
+ 
+
+We were displayed a page where we could scaffold crud views, lists etc.  We found this feature very helpful.
+  
+Using MVC allowed our team to separate controllers for each view, this also helped us divide workload amongst ourselves and overall kept us on track when developing our project.
+  
+![Technology Evaluation](https://github.com/BNU-550/WebStore/blob/master/images/44.png)
+
+ 
+
+Views we also created through each controller
+![Technology Evaluation](https://github.com/BNU-550/WebStore/blob/master/images/44.png)
+
+ 
+
+In Razor Pages, the files have more structure. You have a Razor View and the complete code behind a file. Although we opted for MVC during this project we hope to use razor pages in the future.
+
+Overall, we were happy with the decision we made to use MVC. As it a provided us an organised working experience, where each member had a clearly defined section to develop.
+
+
+
 
 
 # Application Evaluation
