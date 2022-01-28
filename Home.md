@@ -1,4 +1,4 @@
-| Feature Demonstration  | Team  | 10  |# CW2 Project Code Marking
+| Feature Demonstration  | Team  | 10  |# CW2 https://github.com/BNU-550/WebStore
 ## Draft CW2 Mark Scheme (100%)
 
 | Project Deliverable  | Marked By | Max Mark |
